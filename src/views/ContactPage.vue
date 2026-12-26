@@ -1,6 +1,7 @@
 <script setup>
 import { useI18n } from 'vue-i18n'
 import { Phone, Mail, MapPin, Clock, Send, AtSign } from '@lucide/vue'
+import TikTokIcon from '@/components/common/TikTokIcon.vue'
 import { site } from '@/config/site'
 import { usePageTitle } from '@/composables/usePageTitle'
 
@@ -41,7 +42,7 @@ const tel = `tel:${site.phone.replace(/[^+\d]/g, '')}`
       </div>
     </div>
 
-    <div v-if="site.instagram || site.telegram" class="mt-8 flex flex-wrap items-center gap-3">
+    <div v-if="site.instagram || site.telegram || site.tiktok" class="mt-8 flex flex-wrap items-center gap-3">
       <span class="text-sm font-bold tracking-widest text-stone-500 uppercase">{{ t('contacts.social') }}</span>
       <a v-if="site.instagram" :href="site.instagram" target="_blank" rel="noopener"
         class="inline-flex items-center gap-2 rounded-full bg-maroon-700 px-5 py-2.5 text-sm font-semibold text-white hover:bg-maroon-800">
@@ -50,6 +51,10 @@ const tel = `tel:${site.phone.replace(/[^+\d]/g, '')}`
       <a v-if="site.telegram" :href="site.telegram" target="_blank" rel="noopener"
         class="inline-flex items-center gap-2 rounded-full bg-maroon-700 px-5 py-2.5 text-sm font-semibold text-white hover:bg-maroon-800">
         <Send class="size-4" aria-hidden="true" /> Telegram
+      </a>
+      <a v-if="site.tiktok" :href="site.tiktok" target="_blank" rel="noopener"
+        class="inline-flex items-center gap-2 rounded-full bg-maroon-700 px-5 py-2.5 text-sm font-semibold text-white hover:bg-maroon-800">
+        <TikTokIcon class="size-4" /> TikTok
       </a>
     </div>
 

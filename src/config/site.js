@@ -15,5 +15,6 @@ export const site = {
   email: 'tibetstudiostm@gmail.com',
   instagram: 'https://instagram.com/tibetstudios',   // e.g. 'https://instagram.com/yourpage'  (empty = hidden)
   telegram: '',    // e.g. 'https://t.me/yourpage'
+  tiktok: '',      // e.g. 'https://www.tiktok.com/@yourpage'
   // The address and working hours are texts: edit them in src/i18n/*.js (contacts.address, contacts.hours).
 }
